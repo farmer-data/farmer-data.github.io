@@ -1,22 +1,30 @@
 baseURL = "/"   # the GitHub workflow sets the real address when it builds
 locale = "en-US"
-title = "Farmer's Ahref learning note"
+title = "Farmer's Ahrefs Learning Notes"
 theme = "PaperMod"
-enableRobotsTXT = true
+enableRobotsTXT = true   # robots.txt allows crawling and points to /sitemap.xml
+enableGitInfo = true     # "last modified" dates come from git commits, not a bulk stamp
+
+[taxonomies]
+  tag = "tags"   # tags only; no empty /categories/ page
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]   # JSON powers the Search page
 
 [params]
   description = "Notes from taking real websites apart: sitemaps, languages, keywords and content."
+  author = "Farmer"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowToc = true
   ShowBreadCrumbs = true
   ShowPostNavLinks = true
   ShowCodeCopyButtons = true
+  # Google Search Console: paste the code from its "HTML tag" verification method here
+  # [params.analytics.google]
+  #   SiteVerificationTag = ""
   [params.homeInfoParams]
-    Title = "Farmer's Ahref learning note"
+    Title = "Farmer's Ahrefs Learning Notes"
     Content = "What I learn from studying how real sites use sitemaps, languages, keywords and content."
 
 [[menu.main]]
