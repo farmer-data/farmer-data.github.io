@@ -1,0 +1,37 @@
+baseURL = "/"   # the GitHub workflow sets the real address when it builds
+locale = "en-US"
+title = "Farmer's Ahref learning note"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # JSON powers the Search page
+
+[params]
+  description = "Notes from taking real websites apart: sitemaps, languages, keywords and content."
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  [params.homeInfoParams]
+    Title = "Farmer's Ahref learning note"
+    Content = "What I learn from studying how real sites use sitemaps, languages, keywords and content."
+
+[[menu.main]]
+  name = "Posts"
+  pageRef = "/posts"
+  weight = 10
+[[menu.main]]
+  name = "Archive"
+  pageRef = "/archives"
+  weight = 20
+[[menu.main]]
+  name = "Search"
+  pageRef = "/search"
+  weight = 30
+[[menu.main]]
+  name = "Tags"
+  pageRef = "/tags"
+  weight = 40
