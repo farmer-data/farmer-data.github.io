@@ -1,6 +1,6 @@
 ---
 title: "Why 91% of Content Gets No Organic Traffic"
-date: 2026-12-11
+date: 2026-12-10
 draft: false
 tags: ["seo", "ahrefs", "keyword-research", "link-building"]
 summary: "Sam Oh on two reasons pages miss out on Google traffic and how to decide which problem to fix first."
