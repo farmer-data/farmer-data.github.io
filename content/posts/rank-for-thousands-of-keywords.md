@@ -50,3 +50,13 @@ Filtering the Organic keywords report to position #1 and at least 1,000 monthly 
 [![Ahrefs bar chart showing average additional top-10 keyword rankings by word count: 180 for 0–500 words, 191 for 500–1,000, 196 for 1,000–2,000, 213 for 2,000–5,000, and 217 for 5,000 or more.](/images/ahrefs-content-length-keyword-rankings.png)](/images/ahrefs-content-length-keyword-rankings.png)
 
 In Ahrefs’ sample, pages with **up to 500 words** averaged **180** additional top-10 keyword rankings. Pages with **2,000–5,000 words** averaged **213**, and pages with **5,000 or more** averaged **217**. Sam’s advice was to cover the topic and answer the follow-up questions readers are likely to ask. [Ahrefs’ study](https://ahrefs.com/blog/also-rank-for-study/#does-content-length-help) · [Video at 8:05](https://www.youtube.com/watch?v=tnXEtam6ySw&t=485s)
+
+## Top pages
+
+In Ahrefs’ Top pages report for Pollo AI, the filters select rankings in positions **1–3** for keywords with **at least 1,000 monthly searches** across all locations. The six-month chart shows an overall rise in both the number of ranking pages and estimated organic traffic.
+
+[![Ahrefs Top pages performance chart for Pollo AI showing an overall rise in organic pages and estimated organic traffic from June to December 2026.](/images/ahrefs-pollo-top-pages-performance.png)](/images/ahrefs-pollo-top-pages-performance.png)
+
+The December 16 report lists **556 pages** and **268.7K in estimated monthly organic traffic**. The Hailuo AI landing page leads the visible results with an estimated **31,601 monthly visits**.
+
+[![Ahrefs Top pages table for Pollo AI comparing December 16 with November 16, 2026, with the Hailuo AI landing page first in the visible results.](/images/ahrefs-pollo-top-pages-table.png)](/images/ahrefs-pollo-top-pages-table.png)
