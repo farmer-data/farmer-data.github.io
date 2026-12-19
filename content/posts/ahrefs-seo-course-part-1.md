@@ -69,3 +69,5 @@ Content gap analysis shows which keywords the top-ranking pages have in common. 
 6. **Improve readability.** Use short sentences, descriptive subheadings, and a comfortably large font. Write the way you speak, using everyday words.
 7. **Add relevant meta tags.** Use Open Graph tags to control how the page looks when shared on social media.
 8. **Add schema markup.** Use structured data that describes the content on the page.
+
+The course continues with link building and technical SEO in [Part 2]({{< ref "ahrefs-seo-course-part-2.md" >}}).
